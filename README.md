@@ -1,16 +1,19 @@
-## Hi there 👋
+# PrintStays
 
-<!--
-**printstays/printstays** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QR codes you can change after printing, with scan counts. Made for small businesses, schools and libraries: menus, flyers, labels, signs and review cards.
 
-Here are some ideas to get you started:
+**Website:** https://printstays.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Four rules for a printed QR code that scans
+
+1. **Make it at least 0.8 in (2 cm) wide** for anything held in the hand. Farther away, divide the scanning distance by ten: from 5 ft, print it 6 in wide.
+2. **Dark code on a light background.** Inverted or low-contrast codes fail on many phones.
+3. **Keep the white border** (the quiet zone) around the code. Don't let text or the page edge touch it.
+4. **Keep the link short.** A short link makes a code with fewer, bigger squares, so it scans from farther away and survives small prints.
+
+## Free tools
+
+- [Scan a QR code from a picture](https://printstays.com/scan-qr-code-from-image): see where a code leads before you open it. The picture is read on your own device and never uploaded.
+- [QR code size chart](https://printstays.com/qr-code-size)
+- [Which colors scan](https://printstays.com/color-qr-codes)
+- [QR codes that don't expire](https://printstays.com/qr-codes-that-dont-expire)
